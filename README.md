@@ -14,7 +14,7 @@ The site is public. Keep personal data off it: first name only, no home address,
 
 - `index.html` — homepage (hero, where things stand, strongest options, upcoming deadlines, what's new teaser)
 - `universities/index.html` — shortlist overview
-- `universities/*.html` — one page per school (IE, Esade, Babson, ESCP, John Cabot, Universidad Europea, LUISS, H-FARM, Bocconi, Northeastern, Bentley, VU)
+- `universities/*.html` — one page per school. Since 14 Dec 2026 the shortlist is John Cabot, AUR, Richmond, Hotelschool The Hague, BUas, HMSM Maastricht, Regent's, Kozminski, Oxford Brookes (conditional), Babson (reach), plus Webster Leiden and NHL Stenden to look into. Pages for dropped schools (IE, Esade, ESCP, AUP, Universidad Europea, LUISS, H-FARM, Bocconi, Northeastern, Bentley, VU) are kept with a “Dropped” note.
 - `deadlines.html` — live deadlines with status pills
 - `requirements.html` — eligibility, programme fit, tests and cost, IB subjects, diploma rules, open questions, and sources
 - `whats-new.html` — weekly changelog
