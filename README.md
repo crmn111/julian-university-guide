@@ -16,7 +16,7 @@ The site is public. Keep personal data off it: first name only, no home address,
 - `universities/index.html` — shortlist overview
 - `universities/*.html` — one page per school. Since 14 Dec 2026 the shortlist is John Cabot, AUR, Richmond, Hotelschool The Hague, BUas, HMSM Maastricht, Regent's, Kozminski, Oxford Brookes (conditional), Babson (reach), plus Webster Leiden and NHL Stenden to look into. PJATK (Warsaw, English-taught Graphic Design and Multimedia Art) was added locally on 14 Dec 2026. Pages for dropped schools (IE, Esade, ESCP, AUP, Universidad Europea, LUISS, H-FARM, Bocconi, Northeastern, Bentley, VU) are kept with a “Dropped” note.
 - `deadlines.html` — live deadlines with status pills
-- `open-days.html` — open days and online info sessions (added locally 14 Dec 2026), with `open-days.ics` and per-event files in `open-days/`
+- `open-days.html` — open days and online info sessions, as a month-grid calendar view (agenda list on mobile) plus the list view, with `open-days.ics` and per-event files in `open-days/`. Data: `js/open-days-data.js`; calendar: `js/open-days-calendar.js`
 - `requirements.html` — eligibility, programme fit, tests and cost, IB subjects, diploma rules, open questions, and sources
 - `whats-new.html` — weekly changelog
 - `questionnaire.html` — interactive direction questionnaire (built locally 14 Dec 2026, not yet published). Six steps, results profile, and a link to the earlier Google steering form https://forms.gle/XMPBoKjf5RDQf6hw9
@@ -33,7 +33,7 @@ Do this in the same Monday run as the email, after the week's research snapshot 
 
 2. Add a new weekly entry at the **top** of the timeline in `whats-new.html`. Use the heading `Week of [date]`, list only facts that changed, and keep cautious wording (“may qualify to apply”). Copy a short teaser of the same entry into the “What's new this week” card on `index.html`.
 
-3. Update open days: check each shortlist school's official events page, update the table, month cards and "No date published yet" list in `open-days.html`, and regenerate `open-days.ics` and the per-event files. Validate with a parser such as python `icalendar`.
+3. Update open days: check each shortlist school's official events page and update `/workspace/opendays-research/events.json` (the single source of truth), then run `python3 /workspace/opendays-research/build_site.py`. It regenerates `js/open-days-data.js` (calendar view), the list table, month cards and "No date published yet" list in `open-days.html`, `open-days.ics` and the per-event files. Validate with a parser such as python `icalendar`.
 
 4. Update deadlines:
    - Edit the main table and the “next eight weeks” list in `deadlines.html`.
