@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Julian's University Guide//Open days//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BUas (Breda)
+BEGIN:VEVENT
+UID:buas-2027-01-23@julian-university-guide
+DTSTAMP:20261214T160000Z
+DTSTART:20270123T083000Z
+DTEND:20270123T140000Z
+SUMMARY:BUas (Breda) – Open Day
+LOCATION:BUas campus\, Mgr. Hopmansstraat 2\, Breda
+URL:https://www.buas.nl/en/international-students/meet-us/open-day
+DESCRIPTION:Open day. Includes Hotel Management and Creative Business. Plea
+ se verify on the school's site: https://www.buas.nl/en/international-stude
+ nts/meet-us/open-day
+END:VEVENT
+END:VCALENDAR

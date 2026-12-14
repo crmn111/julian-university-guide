@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Julian's University Guide//Open days//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:John Cabot University
+BEGIN:VEVENT
+UID:jcu-2027-04-15@julian-university-guide
+DTSTAMP:20261214T160000Z
+DTSTART:20270415T160000Z
+DTEND:20270415T170000Z
+SUMMARY:John Cabot University – Admissions Overview (webinar)
+LOCATION:Online
+URL:https://www.johncabot.edu/admissions/information-sessions.aspx
+DESCRIPTION:Online session. Programmes\, application process\, admission re
+ quirements and scholarships. Please verify on the school's site: https://w
+ ww.johncabot.edu/admissions/information-sessions.aspx
+END:VEVENT
+END:VCALENDAR

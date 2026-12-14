@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Julian's University Guide//Open days//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:John Cabot University
+BEGIN:VEVENT
+UID:jcu-2027-02-18@julian-university-guide
+DTSTAMP:20261214T160000Z
+DTSTART:20270218T170000Z
+DTEND:20270218T180000Z
+SUMMARY:John Cabot University – Financial Aid Info Session (webinar)
+LOCATION:Online
+URL:https://www.johncabot.edu/admissions/information-sessions.aspx
+DESCRIPTION:Online session. Scholarships and financial aid for undergraduat
+ e students. Please verify on the school's site: https://www.johncabot.edu/
+ admissions/information-sessions.aspx
+END:VEVENT
+END:VCALENDAR

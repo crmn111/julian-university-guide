@@ -14,11 +14,15 @@ The site is public. Keep personal data off it: first name only, no home address,
 
 - `index.html` — homepage (hero, where things stand, strongest options, upcoming deadlines, what's new teaser)
 - `universities/index.html` — shortlist overview
-- `universities/*.html` — one page per school. Since 14 Dec 2026 the shortlist is John Cabot, AUR, Richmond, Hotelschool The Hague, BUas, HMSM Maastricht, Regent's, Kozminski, Oxford Brookes (conditional), Babson (reach), plus Webster Leiden and NHL Stenden to look into. Pages for dropped schools (IE, Esade, ESCP, AUP, Universidad Europea, LUISS, H-FARM, Bocconi, Northeastern, Bentley, VU) are kept with a “Dropped” note.
+- `universities/*.html` — one page per school. Since 14 Dec 2026 the shortlist is John Cabot, AUR, Richmond, Hotelschool The Hague, BUas, HMSM Maastricht, Regent's, Kozminski, Oxford Brookes (conditional), Babson (reach), plus Webster Leiden and NHL Stenden to look into. PJATK (Warsaw, English-taught Graphic Design and Multimedia Art) was added locally on 14 Dec 2026. Pages for dropped schools (IE, Esade, ESCP, AUP, Universidad Europea, LUISS, H-FARM, Bocconi, Northeastern, Bentley, VU) are kept with a “Dropped” note.
 - `deadlines.html` — live deadlines with status pills
+- `open-days.html` — open days and online info sessions (added locally 14 Dec 2026), with `open-days.ics` and per-event files in `open-days/`
 - `requirements.html` — eligibility, programme fit, tests and cost, IB subjects, diploma rules, open questions, and sources
 - `whats-new.html` — weekly changelog
-- `questionnaire.html` — explains the form and links to https://forms.gle/XMPBoKjf5RDQf6hw9
+- `questionnaire.html` — interactive direction questionnaire (built locally 14 Dec 2026, not yet published). Six steps, results profile, and a link to the earlier Google steering form https://forms.gle/XMPBoKjf5RDQf6hw9
+- `js/schools-data.js` — structured shortlist data used to re-rank the shortlist from saved questionnaire results
+- `js/career.js` — questionnaire, scoring, results view, localStorage, and shortlist re-ranking on `index.html` and `universities/index.html`
+- `previews/` — local test screenshots (not needed on the live site)
 - `css/styles.css`, `js/nav.js`, `favicon.svg`, `404.html`
 
 ## Weekly update procedure
@@ -29,17 +33,19 @@ Do this in the same Monday run as the email, after the week's research snapshot 
 
 2. Add a new weekly entry at the **top** of the timeline in `whats-new.html`. Use the heading `Week of [date]`, list only facts that changed, and keep cautious wording (“may qualify to apply”). Copy a short teaser of the same entry into the “What's new this week” card on `index.html`.
 
-3. Update deadlines:
+3. Update open days: check each shortlist school's official events page, update the table, month cards and "No date published yet" list in `open-days.html`, and regenerate `open-days.ics` and the per-event files. Validate with a parser such as python `icalendar`.
+
+4. Update deadlines:
    - Edit the main table and the “next eight weeks” list in `deadlines.html`.
    - Refresh the homepage upcoming-deadlines cards and the hero stat for the next date.
    - If a school's own deadline changed, update that school's page under `universities/` and the tests/cost table on `requirements.html`.
 
-4. Update universities and requirements as needed:
+5. Update universities and requirements as needed:
    - New or changed programmes: shortlist cards on `universities/index.html` and `index.html`, plus a new or edited school page.
    - Eligibility, IB, or diploma-rule changes: `requirements.html` and the affected school page.
    - Change “last update” / “as of” dates in the relevant heroes and intro paragraphs (homepage hero, deadlines kicker, requirements intro).
 
-5. Standing content rules (do not relax these):
+6. Standing content rules (do not relax these):
    - Present tech/AI as optional only, not as an assumed goal.
    - Mention Málaga neutrally.
    - Use cautious wording such as “may qualify to apply”; never imply admission.
@@ -47,7 +53,7 @@ Do this in the same Monday run as the email, after the week's research snapshot 
    - Keep last names, emails, grades, addresses, and form-admin links off the public site.
    - Leave the footer exactly as `Powered by Grok Bot.` (with the full stop). No GConf branding.
 
-6. Check locally, then publish:
+7. Check locally, then publish:
 
 ```bash
 cd /workspace/julian-website-src
@@ -61,7 +67,7 @@ git commit -m "Weekly update: [week date], [short summary of changes]"
 git push origin main
 ```
 
-7. After a minute or two, curl the live URL and the pages you changed:
+8. After a minute or two, curl the live URL and the pages you changed:
 
 ```bash
 curl -sI https://crmn111.github.io/julian-university-guide/
@@ -69,7 +75,23 @@ curl -sI https://crmn111.github.io/julian-university-guide/
 
 GitHub Pages serves the `main` branch from the repository root. No build step is required.
 
-8. Put the live site URL in the weekly email as a clear button or link (in addition to the questionnaire link). Do not replace the questionnaire button.
+9. Put the live site URL in the weekly email as a clear button or link (in addition to the questionnaire link). Do not replace the questionnaire button.
+
+## Direction questionnaire and school data file
+
+The interactive questionnaire on `questionnaire.html` saves results only in the visitor's browser (localStorage key `julianDirectionResults.v1`). When results exist, `index.html` (top matches) and `universities/index.html` show a re-ranked list with a "Matched to your answers" badge and a "why this matches" line. Without saved results, the curated default order is shown.
+
+Ranking: 58% direction fit (the school's direction weights compared with the answer profile) + 16% country preference + 10% city size + 8% people-facing vs behind-the-scenes + 8% applied vs academic + a small tier prior. The reach option gets a small extra penalty so it does not jump ahead of realistic fits. Schools are never hidden; entry-fit flags (GPA statement, Foundation route, likely SAT/AP blocker, portfolio) stay visible, and Babson stays labelled "Reach".
+
+"Send my results" opens a pre-filled email (mailto) to Julian's address with Dirk in CC. Julian sends it himself; nothing is sent automatically.
+
+Each Monday, keep `js/schools-data.js` in sync with the site:
+
+1. For every school added, dropped or moved to another tier, add, remove or edit its entry in `js/schools-data.js`. Keep `defaultOrder` equal to the curated order on `universities/index.html`, and `tier / tierLabel` equal to the card pill.
+2. Update `programmes, meta, blurb, city, country, countryKey and citySize` from the school page. Use only facts already on the site or in that week's report.
+3. Review `directions weights` (0–3 for business, entrepreneurship, design, hospitality), `peopleFacing and applied` (0–1) when programmes change. These are editorial fit judgements.
+4. Update `entryFlags` when entry requirements change.
+5. Serve locally and check that the default order still matches `universities/index.html`, then complete the questionnaire once and confirm the matched list shows every current shortlist school.
 
 ## Design
 

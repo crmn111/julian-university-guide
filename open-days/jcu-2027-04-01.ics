@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Julian's University Guide//Open days//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:John Cabot University
+BEGIN:VEVENT
+UID:jcu-2027-04-01@julian-university-guide
+DTSTAMP:20261214T160000Z
+DTSTART:20270401T160000Z
+DTEND:20270401T170000Z
+SUMMARY:John Cabot University – Student Ambassadors Q&A (webinar)
+LOCATION:Online
+URL:https://www.johncabot.edu/admissions/information-sessions.aspx
+DESCRIPTION:Online session. Please verify on the school's site: https://www
+ .johncabot.edu/admissions/information-sessions.aspx
+END:VEVENT
+END:VCALENDAR

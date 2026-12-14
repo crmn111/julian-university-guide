@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Julian's University Guide//Open days//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hotelschool The Hague
+BEGIN:VEVENT
+UID:hth-2027-01-14@julian-university-guide
+DTSTAMP:20261214T160000Z
+DTSTART:20270114T180000Z
+DTEND:20270114T190000Z
+SUMMARY:Hotelschool The Hague – Bachelor | Online Discovery Session
+LOCATION:Online
+URL:https://www.hotelschool.nl/open-days/
+DESCRIPTION:Online session. Time as listed on the school's open days page (
+ the school's Eventbrite listing shows 20:00–21:00 CET). Please verify on
+  the school's site: https://www.hotelschool.nl/open-days/
+END:VEVENT
+END:VCALENDAR

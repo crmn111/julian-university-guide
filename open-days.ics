@@ -1,0 +1,309 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Julian's University Guide//Open days//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Julian's University Guide – open days and info sessions
+BEGIN:VEVENT
+UID:hth-2027-01-05@julian-university-guide
+DTSTAMP:20261214T160000Z
+DTSTART:20270105T160000Z
+DTEND:20270105T170000Z
+SUMMARY:Hotelschool The Hague – Bachelor | Online Discovery Session
+LOCATION:Online
+URL:https://www.hotelschool.nl/open-days/
+DESCRIPTION:Online session. Time as listed on the school's open days page (
+ the school's Eventbrite listing shows 18:00–19:00 CET). Please verify on
+  the school's site: https://www.hotelschool.nl/open-days/
+END:VEVENT
+BEGIN:VEVENT
+UID:hth-2027-01-09@julian-university-guide
+DTSTAMP:20261214T160000Z
+DTSTART:20270109T090000Z
+DTEND:20270109T160000Z
+SUMMARY:Hotelschool The Hague – Info Market Day (open day)
+LOCATION:Hotelschool The Hague\, Amsterdam campus
+URL:https://www.hotelschool.nl/open-days/
+DESCRIPTION:Open day. Open campus event\; plenary sessions on the Bachelor 
+ programme during the day. Tickets open two weeks before at noon. Please ve
+ rify on the school's site: https://www.hotelschool.nl/open-days/
+END:VEVENT
+BEGIN:VEVENT
+UID:maastricht-2027-01-09@julian-university-guide
+DTSTAMP:20261214T160000Z
+DTSTART:20270109T130000Z
+DTEND:20270109T140000Z
+SUMMARY:Hotel Management School Maastricht – Intro webinar
+LOCATION:Online
+URL:https://www.hotelschoolmaastricht.nl/en/bachelor-hotelmanagement/openda
+ ys/webinars
+DESCRIPTION:Online session. About 30 minutes. Attending the webinar is the 
+ first step to an invitation for an on-campus open day. Please verify on th
+ e school's site: https://www.hotelschoolmaastricht.nl/en/bachelor-hotelman
+ agement/opendays/webinars
+END:VEVENT
+BEGIN:VEVENT
+UID:hth-2027-01-14@julian-university-guide
+DTSTAMP:20261214T160000Z
+DTSTART:20270114T180000Z
+DTEND:20270114T190000Z
+SUMMARY:Hotelschool The Hague – Bachelor | Online Discovery Session
+LOCATION:Online
+URL:https://www.hotelschool.nl/open-days/
+DESCRIPTION:Online session. Time as listed on the school's open days page (
+ the school's Eventbrite listing shows 20:00–21:00 CET). Please verify on
+  the school's site: https://www.hotelschool.nl/open-days/
+END:VEVENT
+BEGIN:VEVENT
+UID:hth-2027-01-19@julian-university-guide
+DTSTAMP:20261214T160000Z
+DTSTART:20270119T170000Z
+DTEND:20270119T180000Z
+SUMMARY:Hotelschool The Hague – Bachelor | Online Discovery Session
+LOCATION:Online
+URL:https://www.eventbrite.nl/o/hotelschool-the-hague-34412457715
+DESCRIPTION:Online session. Listed on the school's Eventbrite organiser pag
+ e. Please verify on the school's site: https://www.eventbrite.nl/o/hotelsc
+ hool-the-hague-34412457715
+END:VEVENT
+BEGIN:VEVENT
+UID:maastricht-2027-01-19@julian-university-guide
+DTSTAMP:20261214T160000Z
+DTSTART:20270119T180000Z
+DTEND:20270119T190000Z
+SUMMARY:Hotel Management School Maastricht – Intro webinar
+LOCATION:Online
+URL:https://www.hotelschoolmaastricht.nl/en/bachelor-hotelmanagement/openda
+ ys/webinars
+DESCRIPTION:Online session. About 30 minutes. Attending the webinar is the 
+ first step to an invitation for an on-campus open day. Please verify on th
+ e school's site: https://www.hotelschoolmaastricht.nl/en/bachelor-hotelman
+ agement/opendays/webinars
+END:VEVENT
+BEGIN:VEVENT
+UID:buas-2027-01-23@julian-university-guide
+DTSTAMP:20261214T160000Z
+DTSTART:20270123T083000Z
+DTEND:20270123T140000Z
+SUMMARY:BUas (Breda) – Open Day
+LOCATION:BUas campus\, Mgr. Hopmansstraat 2\, Breda
+URL:https://www.buas.nl/en/international-students/meet-us/open-day
+DESCRIPTION:Open day. Includes Hotel Management and Creative Business. Plea
+ se verify on the school's site: https://www.buas.nl/en/international-stude
+ nts/meet-us/open-day
+END:VEVENT
+BEGIN:VEVENT
+UID:hth-2027-01-28@julian-university-guide
+DTSTAMP:20261214T160000Z
+DTSTART:20270128T190000Z
+DTEND:20270128T200000Z
+SUMMARY:Hotelschool The Hague – Bachelor | Online Discovery Session
+LOCATION:Online
+URL:https://www.eventbrite.nl/o/hotelschool-the-hague-34412457715
+DESCRIPTION:Online session. Listed on the school's Eventbrite organiser pag
+ e. Please verify on the school's site: https://www.eventbrite.nl/o/hotelsc
+ hool-the-hague-34412457715
+END:VEVENT
+BEGIN:VEVENT
+UID:buas-2027-02-02@julian-university-guide
+DTSTAMP:20261214T160000Z
+DTSTART:20270202T160000Z
+DTEND:20270202T180000Z
+SUMMARY:BUas (Breda) – Digital Discovery Day
+LOCATION:Online
+URL:https://www.buas.nl/en/international-students/meet-us/open-day
+DESCRIPTION:Online session. Please verify on the school's site: https://www
+ .buas.nl/en/international-students/meet-us/open-day
+END:VEVENT
+BEGIN:VEVENT
+UID:jcu-2027-02-04@julian-university-guide
+DTSTAMP:20261214T160000Z
+DTSTART:20270204T170000Z
+DTEND:20270204T180000Z
+SUMMARY:John Cabot University – Student Life at JCU (webinar)
+LOCATION:Online
+URL:https://www.johncabot.edu/admissions/information-sessions.aspx
+DESCRIPTION:Online session. Free online session. Please verify on the schoo
+ l's site: https://www.johncabot.edu/admissions/information-sessions.aspx
+END:VEVENT
+BEGIN:VEVENT
+UID:jcu-2027-02-18@julian-university-guide
+DTSTAMP:20261214T160000Z
+DTSTART:20270218T170000Z
+DTEND:20270218T180000Z
+SUMMARY:John Cabot University – Financial Aid Info Session (webinar)
+LOCATION:Online
+URL:https://www.johncabot.edu/admissions/information-sessions.aspx
+DESCRIPTION:Online session. Scholarships and financial aid for undergraduat
+ e students. Please verify on the school's site: https://www.johncabot.edu/
+ admissions/information-sessions.aspx
+END:VEVENT
+BEGIN:VEVENT
+UID:jcu-2027-02-25@julian-university-guide
+DTSTAMP:20261214T160000Z
+DTSTART:20270225T230000Z
+DTEND:20270226T000000Z
+SUMMARY:John Cabot University – Undergraduate Info Session for Parents (w
+ ebinar)
+LOCATION:Online
+URL:https://www.johncabot.edu/admissions/information-sessions.aspx
+DESCRIPTION:Online session. For parents and families\; 6 PM EST = 00:00 CET
+  on 26 February. Please verify on the school's site: https://www.johncabot
+ .edu/admissions/information-sessions.aspx
+END:VEVENT
+BEGIN:VEVENT
+UID:richmond-2027-02-27@julian-university-guide
+DTSTAMP:20261214T160000Z
+DTSTART:20270227T140000Z
+DTEND:20270227T170000Z
+SUMMARY:Richmond American University London – Undergraduate Open Day
+LOCATION:Richmond American University London\, Chiswick Park\, London
+URL:https://www.richmond.ac.uk/news-events/events/
+DESCRIPTION:Open day. Campus open day. Please verify on the school's site: 
+ https://www.richmond.ac.uk/news-events/events/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2027-03-06-campus@julian-university-guide
+DTSTAMP:20261214T160000Z
+DTSTART:20270306T090000Z
+DTEND:20270306T140000Z
+SUMMARY:NHL Stenden – On-Campus Open Day
+LOCATION:NHL Stenden\, Leeuwarden (also Emmen and Meppel)
+URL:https://www.nhlstenden.com/en/events
+DESCRIPTION:Open day. Please verify on the school's site: https://www.nhlst
+ enden.com/en/events
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2027-03-06-online@julian-university-guide
+DTSTAMP:20261214T160000Z
+DTSTART:20270306T100000Z
+DTEND:20270306T140000Z
+SUMMARY:NHL Stenden – Online Open Day
+LOCATION:Online
+URL:https://www.nhlstenden.com/en/events
+DESCRIPTION:Online session. Please verify on the school's site: https://www
+ .nhlstenden.com/en/events
+END:VEVENT
+BEGIN:VEVENT
+UID:buas-2027-03-17@julian-university-guide
+DTSTAMP:20261214T160000Z
+DTSTART:20270317T170000Z
+DTEND:20270317T200000Z
+SUMMARY:BUas (Breda) – Open Day (evening)
+LOCATION:BUas campus\, Breda
+URL:https://www.buas.nl/en/international-students/meet-us/open-day
+DESCRIPTION:Open day. Listed under open days 2026–2027. Please verify on 
+ the school's site: https://www.buas.nl/en/international-students/meet-us/o
+ pen-day
+END:VEVENT
+BEGIN:VEVENT
+UID:pjatk-2027-03-18@julian-university-guide
+DTSTAMP:20261214T160000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:PJATK (Warsaw) – Open Day
+LOCATION:PJATK\, ul. Koszykowa 86\, Warsaw
+URL:https://pja.edu.pl/dni-otwarte-w-pjatk-2026-2027/
+DESCRIPTION:Open day. Time not published. Campus tours in Polish or English
+ . Please verify on the school's site: https://pja.edu.pl/dni-otwarte-w-pja
+ tk-2026-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:jcu-2027-04-01@julian-university-guide
+DTSTAMP:20261214T160000Z
+DTSTART:20270401T160000Z
+DTEND:20270401T170000Z
+SUMMARY:John Cabot University – Student Ambassadors Q&A (webinar)
+LOCATION:Online
+URL:https://www.johncabot.edu/admissions/information-sessions.aspx
+DESCRIPTION:Online session. Please verify on the school's site: https://www
+ .johncabot.edu/admissions/information-sessions.aspx
+END:VEVENT
+BEGIN:VEVENT
+UID:pjatk-2027-04-10@julian-university-guide
+DTSTAMP:20261214T160000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:PJATK (Warsaw) – Open Day
+LOCATION:PJATK\, ul. Koszykowa 86\, Warsaw
+URL:https://pja.edu.pl/dni-otwarte-w-pjatk-2026-2027/
+DESCRIPTION:Open day. Time not published. Campus tours in Polish or English
+ . Please verify on the school's site: https://pja.edu.pl/dni-otwarte-w-pja
+ tk-2026-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:jcu-2027-04-15@julian-university-guide
+DTSTAMP:20261214T160000Z
+DTSTART:20270415T160000Z
+DTEND:20270415T170000Z
+SUMMARY:John Cabot University – Admissions Overview (webinar)
+LOCATION:Online
+URL:https://www.johncabot.edu/admissions/information-sessions.aspx
+DESCRIPTION:Online session. Programmes\, application process\, admission re
+ quirements and scholarships. Please verify on the school's site: https://w
+ ww.johncabot.edu/admissions/information-sessions.aspx
+END:VEVENT
+BEGIN:VEVENT
+UID:regents-2027-04-28@julian-university-guide
+DTSTAMP:20261214T160000Z
+DTSTART:20270428T123000Z
+DTEND:20270428T151500Z
+SUMMARY:Regent's University London – The Regent's Difference – on campu
+ s open day
+LOCATION:Regent's University London\, Regent's Park\, London
+URL:https://www.regents.ac.uk/events/the-regents-difference-on-campus-open-
+ day
+DESCRIPTION:Open day. Please verify on the school's site: https://www.regen
+ ts.ac.uk/events/the-regents-difference-on-campus-open-day
+END:VEVENT
+BEGIN:VEVENT
+UID:pjatk-2027-05-20@julian-university-guide
+DTSTAMP:20261214T160000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:PJATK (Warsaw) – Open Day
+LOCATION:PJATK\, ul. Koszykowa 86\, Warsaw
+URL:https://pja.edu.pl/dni-otwarte-w-pjatk-2026-2027/
+DESCRIPTION:Open day. Time not published. Campus tours in Polish or English
+ . Please verify on the school's site: https://pja.edu.pl/dni-otwarte-w-pja
+ tk-2026-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:regents-2027-06-02@julian-university-guide
+DTSTAMP:20261214T160000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+SUMMARY:Regent's University London – The Regent's Difference – on campu
+ s open day
+LOCATION:Regent's University London\, Regent's Park\, London
+URL:https://www.regents.ac.uk/events/the-regents-difference-on-campus-open-
+ day
+DESCRIPTION:Open day. Listed under upcoming dates\; time not published. Ple
+ ase verify on the school's site: https://www.regents.ac.uk/events/the-rege
+ nts-difference-on-campus-open-day
+END:VEVENT
+BEGIN:VEVENT
+UID:pjatk-2027-06-19@julian-university-guide
+DTSTAMP:20261214T160000Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:PJATK (Warsaw) – Open Day
+LOCATION:PJATK\, ul. Koszykowa 86\, Warsaw
+URL:https://pja.edu.pl/dni-otwarte-w-pjatk-2026-2027/
+DESCRIPTION:Open day. Time not published. Campus tours in Polish or English
+ . Please verify on the school's site: https://pja.edu.pl/dni-otwarte-w-pja
+ tk-2026-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:pjatk-2027-07-15@julian-university-guide
+DTSTAMP:20261214T160000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:PJATK (Warsaw) – Open Day
+LOCATION:PJATK\, ul. Koszykowa 86\, Warsaw
+URL:https://pja.edu.pl/dni-otwarte-w-pjatk-2026-2027/
+DESCRIPTION:Open day. Time not published. Campus tours in Polish or English
+ . Please verify on the school's site: https://pja.edu.pl/dni-otwarte-w-pja
+ tk-2026-2027/
+END:VEVENT
+END:VCALENDAR

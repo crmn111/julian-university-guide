@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Julian's University Guide//Open days//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BUas (Breda)
+BEGIN:VEVENT
+UID:buas-2027-02-02@julian-university-guide
+DTSTAMP:20261214T160000Z
+DTSTART:20270202T160000Z
+DTEND:20270202T180000Z
+SUMMARY:BUas (Breda) – Digital Discovery Day
+LOCATION:Online
+URL:https://www.buas.nl/en/international-students/meet-us/open-day
+DESCRIPTION:Online session. Please verify on the school's site: https://www
+ .buas.nl/en/international-students/meet-us/open-day
+END:VEVENT
+END:VCALENDAR

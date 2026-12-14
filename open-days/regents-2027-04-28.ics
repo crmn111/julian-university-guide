@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Julian's University Guide//Open days//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Regent's University London
+BEGIN:VEVENT
+UID:regents-2027-04-28@julian-university-guide
+DTSTAMP:20261214T160000Z
+DTSTART:20270428T123000Z
+DTEND:20270428T151500Z
+SUMMARY:Regent's University London – The Regent's Difference – on campu
+ s open day
+LOCATION:Regent's University London\, Regent's Park\, London
+URL:https://www.regents.ac.uk/events/the-regents-difference-on-campus-open-
+ day
+DESCRIPTION:Open day. Please verify on the school's site: https://www.regen
+ ts.ac.uk/events/the-regents-difference-on-campus-open-day
+END:VEVENT
+END:VCALENDAR

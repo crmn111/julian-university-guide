@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Julian's University Guide//Open days//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hotelschool The Hague
+BEGIN:VEVENT
+UID:hth-2027-01-09@julian-university-guide
+DTSTAMP:20261214T160000Z
+DTSTART:20270109T090000Z
+DTEND:20270109T160000Z
+SUMMARY:Hotelschool The Hague – Info Market Day (open day)
+LOCATION:Hotelschool The Hague\, Amsterdam campus
+URL:https://www.hotelschool.nl/open-days/
+DESCRIPTION:Open day. Open campus event\; plenary sessions on the Bachelor 
+ programme during the day. Tickets open two weeks before at noon. Please ve
+ rify on the school's site: https://www.hotelschool.nl/open-days/
+END:VEVENT
+END:VCALENDAR

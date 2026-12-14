@@ -16,7 +16,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../css/styles.css">
 </head>
-<body>
+<body data-root="../">
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="header-inner">
@@ -30,9 +30,10 @@
         <li><a href="../index.html">Home</a></li>
         <li><a href="../universities/index.html" aria-current="page">Universities</a></li>
         <li><a href="../deadlines.html">Deadlines</a></li>
+        <li><a href="../open-days.html">Open days</a></li>
         <li><a href="../requirements.html">Requirements</a></li>
         <li><a href="../whats-new.html">What's new</a></li>
-        <li><a class="nav-cta" href="../questionnaire.html">Questionnaire</a></li>
+        <li><a class="nav-cta" href="../questionnaire.html">Direction quiz</a></li>
         </ul>
       </nav>
     </div>
@@ -47,6 +48,8 @@
       </div>
     </section>
     <div class="wrap">
+      <div data-shortlist="universities"></div>
+      <div data-default-shortlist>
       <section class="section">
         <div class="section-head"><h2 id="top">Top picks</h2></div>
         <div class="grid-3">
@@ -126,7 +129,13 @@
             <p class="card-meta"><span>Leeuwarden</span><span>4 years</span><span>€2,771 (2027–28, EU)</span></p>
             <p>A lower-cost Dutch hospitality bachelor's; diplomas assessed individually. Julian may qualify to apply.</p>
           </article>
-        </div>
+          <article class="card amber">
+            <span class="pill">New · design</span>
+            <h3><a href="pjatk.html">Polish-Japanese Academy of Information Technology (PJATK)</a></h3>
+            <p class="card-meta"><span>Warsaw</span><span>3 years</span><span>PLN 24,000 a year (2026/27)</span></p>
+            <p>BA Graphic Design and Multimedia Art (New Media Arts), taught in English. Art and design focused. Admission by art portfolio and interview in English; no SAT. Enrolment 5 April – 30 September 2027. Julian may qualify to apply.</p>
+          </article>
+</div>
       </section>
       <section class="section">
         <div class="section-head"><h2 id="reach">Reach</h2></div>
@@ -143,6 +152,7 @@
           </article>
         </div>
       </section>
+      </div>
       <p class="note">Status as of 14 December 2026. “May qualify to apply” does not imply admission. Nothing here involved contacting any school.</p>
     </div>
   </main>
@@ -158,6 +168,7 @@
         <li><a href="../index.html">Home</a></li>
         <li><a href="../universities/index.html">Universities</a></li>
         <li><a href="../deadlines.html">Deadlines</a></li>
+        <li><a href="../open-days.html">Open days</a></li>
         <li><a href="../requirements.html">Entry requirements</a></li>
         <li><a href="../whats-new.html">What's new</a></li>
       </ul>
@@ -165,7 +176,7 @@
     <div>
       <h2>For Julian</h2>
       <ul class="footer-links">
-        <li><a href="../questionnaire.html">Questionnaire</a></li>
+        <li><a href="../questionnaire.html">Direction quiz</a></li>
         <li><a href="https://forms.gle/XMPBoKjf5RDQf6hw9" rel="noopener noreferrer">Open the form</a></li>
         <li><a href="../requirements.html#sources">Sources</a></li>
       </ul>
@@ -173,6 +184,8 @@
   </div>
   <p class="powered">Powered by Grok Bot.</p>
 </footer>
+  <script src="../js/schools-data.js" defer></script>
+  <script src="../js/career.js" defer></script>
   <script src="../js/nav.js" defer></script>
 </body>
 </html>

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Julian's University Guide//Open days//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NHL Stenden
+BEGIN:VEVENT
+UID:nhl-2027-03-06-online@julian-university-guide
+DTSTAMP:20261214T160000Z
+DTSTART:20270306T100000Z
+DTEND:20270306T140000Z
+SUMMARY:NHL Stenden – Online Open Day
+LOCATION:Online
+URL:https://www.nhlstenden.com/en/events
+DESCRIPTION:Online session. Please verify on the school's site: https://www
+ .nhlstenden.com/en/events
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Julian's University Guide//Open days//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:John Cabot University
+BEGIN:VEVENT
+UID:jcu-2027-02-04@julian-university-guide
+DTSTAMP:20261214T160000Z
+DTSTART:20270204T170000Z
+DTEND:20270204T180000Z
+SUMMARY:John Cabot University – Student Life at JCU (webinar)
+LOCATION:Online
+URL:https://www.johncabot.edu/admissions/information-sessions.aspx
+DESCRIPTION:Online session. Free online session. Please verify on the schoo
+ l's site: https://www.johncabot.edu/admissions/information-sessions.aspx
+END:VEVENT
+END:VCALENDAR

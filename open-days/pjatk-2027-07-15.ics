@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Julian's University Guide//Open days//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:PJATK (Warsaw)
+BEGIN:VEVENT
+UID:pjatk-2027-07-15@julian-university-guide
+DTSTAMP:20261214T160000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:PJATK (Warsaw) – Open Day
+LOCATION:PJATK\, ul. Koszykowa 86\, Warsaw
+URL:https://pja.edu.pl/dni-otwarte-w-pjatk-2026-2027/
+DESCRIPTION:Open day. Time not published. Campus tours in Polish or English
+ . Please verify on the school's site: https://pja.edu.pl/dni-otwarte-w-pja
+ tk-2026-2027/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Julian's University Guide//Open days//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NHL Stenden
+BEGIN:VEVENT
+UID:nhl-2027-03-06-campus@julian-university-guide
+DTSTAMP:20261214T160000Z
+DTSTART:20270306T090000Z
+DTEND:20270306T140000Z
+SUMMARY:NHL Stenden – On-Campus Open Day
+LOCATION:NHL Stenden\, Leeuwarden (also Emmen and Meppel)
+URL:https://www.nhlstenden.com/en/events
+DESCRIPTION:Open day. Please verify on the school's site: https://www.nhlst
+ enden.com/en/events
+END:VEVENT
+END:VCALENDAR

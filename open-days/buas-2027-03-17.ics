@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Julian's University Guide//Open days//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BUas (Breda)
+BEGIN:VEVENT
+UID:buas-2027-03-17@julian-university-guide
+DTSTAMP:20261214T160000Z
+DTSTART:20270317T170000Z
+DTEND:20270317T200000Z
+SUMMARY:BUas (Breda) – Open Day (evening)
+LOCATION:BUas campus\, Breda
+URL:https://www.buas.nl/en/international-students/meet-us/open-day
+DESCRIPTION:Open day. Listed under open days 2026–2027. Please verify on 
+ the school's site: https://www.buas.nl/en/international-students/meet-us/o
+ pen-day
+END:VEVENT
+END:VCALENDAR

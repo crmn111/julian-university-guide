@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Julian's University Guide//Open days//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hotel Management School Maastricht
+BEGIN:VEVENT
+UID:maastricht-2027-01-09@julian-university-guide
+DTSTAMP:20261214T160000Z
+DTSTART:20270109T130000Z
+DTEND:20270109T140000Z
+SUMMARY:Hotel Management School Maastricht – Intro webinar
+LOCATION:Online
+URL:https://www.hotelschoolmaastricht.nl/en/bachelor-hotelmanagement/openda
+ ys/webinars
+DESCRIPTION:Online session. About 30 minutes. Attending the webinar is the 
+ first step to an invitation for an on-campus open day. Please verify on th
+ e school's site: https://www.hotelschoolmaastricht.nl/en/bachelor-hotelman
+ agement/opendays/webinars
+END:VEVENT
+END:VCALENDAR
